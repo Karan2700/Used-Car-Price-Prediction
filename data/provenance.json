@@ -1,0 +1,14 @@
+{
+  "source_commit": "2acef376799cfaf77b9a28cb15d1c6974806fdc1",
+  "git_blob_sha": "7dbe08c83bc05e45556da2e03c19a37098318bc3",
+  "source_repository": "https://github.com/mohamed-reda/used_car_price_prediction_with_linear_regression",
+  "source_path": "1.04. Real-life example.csv",
+  "sha256": "4be0c406c4dd157f03f490f6fb2685deec890fc104f4eb55b6e7fa225b16b4bf",
+  "bytes": 220756,
+  "currency": null,
+  "mileage_units": null,
+  "engine_units": null,
+  "collection_period": null,
+  "market": null,
+  "registration_definition": "Source yes/no status; legal meaning undocumented"
+}

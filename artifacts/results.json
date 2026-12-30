@@ -1,0 +1,203 @@
+{
+  "project": "Used Car Price Explorer",
+  "audit": {
+    "source_rows": 4345,
+    "source_columns": 9,
+    "missing_source": {
+      "Brand": 0,
+      "Price": 172,
+      "Body": 0,
+      "Mileage": 0,
+      "EngineV": 150,
+      "Engine Type": 0,
+      "Registration": 0,
+      "Year": 0,
+      "Model": 0
+    },
+    "exact_duplicate_rows_source": 73,
+    "missing_or_invalid_price_rows": 172,
+    "duplicate_labeled_rows_removed": 50,
+    "invalid_engine_values_set_missing": 20,
+    "analysis_rows": 4123,
+    "configuration_groups": 4005,
+    "repeated_configuration_groups": 82,
+    "brands": [
+      "Audi",
+      "BMW",
+      "Mercedes-Benz",
+      "Mitsubishi",
+      "Renault",
+      "Toyota",
+      "Volkswagen"
+    ],
+    "vehicle_models": 308,
+    "model_year_range": [
+      1969,
+      2016
+    ],
+    "group_rule": "Exact agreement on all eight cleaned predictors; price excluded. Configuration proxy, not verified vehicle identity.",
+    "engine_rule": "Nonpositive or greater-than-10 engine values are treated as missing; remaining missing inputs are imputed within training folds.",
+    "outlier_rule": "Plausible high prices and high mileage remain in training and test evaluation.",
+    "sha256": "4be0c406c4dd157f03f490f6fb2685deec890fc104f4eb55b6e7fa225b16b4bf"
+  },
+  "provenance": {
+    "source_commit": "2acef376799cfaf77b9a28cb15d1c6974806fdc1",
+    "git_blob_sha": "7dbe08c83bc05e45556da2e03c19a37098318bc3",
+    "source_repository": "https://github.com/mohamed-reda/used_car_price_prediction_with_linear_regression",
+    "source_path": "1.04. Real-life example.csv",
+    "sha256": "4be0c406c4dd157f03f490f6fb2685deec890fc104f4eb55b6e7fa225b16b4bf",
+    "bytes": 220756,
+    "currency": null,
+    "mileage_units": null,
+    "engine_units": null,
+    "collection_period": null,
+    "market": null,
+    "registration_definition": "Source yes/no status; legal meaning undocumented"
+  },
+  "winner": "SVR \u00b7 log price \u00b7 C=3",
+  "selected_baseline": "Brand/model median",
+  "test": [
+    {
+      "model": "SVR \u00b7 log price \u00b7 C=3",
+      "n": 827,
+      "mae": 3275.8020921203915,
+      "rmse": 7806.252602084344,
+      "r2": 0.9105578054561162,
+      "median_absolute_error": 1285.530696026115,
+      "within_10_percent": 0.4486094316807739,
+      "within_20_percent": 0.7303506650544136
+    },
+    {
+      "model": "Linear regression \u00b7 log price",
+      "n": 827,
+      "mae": 4122.299144308171,
+      "rmse": 11671.849728310124,
+      "r2": 0.8000429962206568,
+      "median_absolute_error": 1379.2034056362172,
+      "within_10_percent": 0.41717049576783555,
+      "within_20_percent": 0.6831922611850061
+    },
+    {
+      "model": "Random Forest \u00b7 raw price",
+      "n": 827,
+      "mae": 3962.2485355495296,
+      "rmse": 9834.441786633817,
+      "r2": 0.8580430455561485,
+      "median_absolute_error": 1463.7285084906407,
+      "within_10_percent": 0.39903264812575573,
+      "within_20_percent": 0.6698911729141476
+    },
+    {
+      "model": "Global median",
+      "n": 827,
+      "mae": 13496.450580411123,
+      "rmse": 27582.356930449376,
+      "r2": -0.11665751711516426,
+      "median_absolute_error": 6000.0,
+      "within_10_percent": 0.10278113663845223,
+      "within_20_percent": 0.20918984280532044
+    },
+    {
+      "model": "Brand median",
+      "n": 827,
+      "mae": 13128.03892382104,
+      "rmse": 26808.683945293025,
+      "r2": -0.054892573679190315,
+      "median_absolute_error": 6150.75,
+      "within_10_percent": 0.10278113663845223,
+      "within_20_percent": 0.22370012091898428
+    },
+    {
+      "model": "Brand/model median",
+      "n": 827,
+      "mae": 9416.069987908102,
+      "rmse": 25509.252607421146,
+      "r2": 0.04489149048975549,
+      "median_absolute_error": 3375.0,
+      "within_10_percent": 0.22732769044740025,
+      "within_20_percent": 0.3893591293833132
+    }
+  ],
+  "development_rows": 3296,
+  "test_rows": 827,
+  "development_groups": 3204,
+  "test_groups": 801,
+  "group_overlap": 0,
+  "candidate_count": 18,
+  "top_drivers": [
+    {
+      "feature": "year",
+      "mae_increase": 7748.877813922316,
+      "std": 181.86667008523702
+    },
+    {
+      "feature": "Brand + model",
+      "mae_increase": 4725.10649666861,
+      "std": 79.20667848346329
+    },
+    {
+      "feature": "engine_volume",
+      "mae_increase": 3216.576107261666,
+      "std": 218.9734635217711
+    },
+    {
+      "feature": "mileage",
+      "mae_increase": 2261.284336314126,
+      "std": 247.43353872879146
+    },
+    {
+      "feature": "registration",
+      "mae_increase": 968.9378080444146,
+      "std": 238.13063757707147
+    },
+    {
+      "feature": "body",
+      "mae_increase": 619.9388523894154,
+      "std": 54.29052722127903
+    },
+    {
+      "feature": "engine_type",
+      "mae_increase": 426.75116090475603,
+      "std": 105.18842124155987
+    }
+  ],
+  "scope": "Historical listing sample; collection date, market, currency, and mileage units are not documented by the supplied CSV.",
+  "test_only_models": [
+    "Audi / S4",
+    "BMW / 120",
+    "BMW / 524",
+    "BMW / 728",
+    "Mercedes-Benz / CLA 220",
+    "Mercedes-Benz / CLC 180",
+    "Mercedes-Benz / CLC 200",
+    "Mercedes-Benz / CLK 220",
+    "Mercedes-Benz / GLC-Class",
+    "Mercedes-Benz / GLK 300",
+    "Mercedes-Benz / Sprinter 311",
+    "Mercedes-Benz / Sprinter 324",
+    "Mercedes-Benz / Vaneo",
+    "Renault / 11",
+    "Renault / Latitude",
+    "Renault / Modus",
+    "Toyota / 4Runner",
+    "Toyota / Land Cruiser 76",
+    "Toyota / Matrix",
+    "Volkswagen / Golf GTI",
+    "Volkswagen / Pointer"
+  ],
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.9.4",
+    "joblib": "1.5.3"
+  },
+  "notes": [
+    "Price is evaluated on its original recorded scale.",
+    "All valid-price luxury and high-mileage listings remain eligible.",
+    "Groups are identical predictor configurations, not verified vehicle identities.",
+    "Preprocessing is fitted within training folds.",
+    "Direct log inverse; point predictions without calibrated intervals."
+  ]
+}

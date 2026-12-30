@@ -1,0 +1,40 @@
+{
+  "source_rows": 4345,
+  "source_columns": 9,
+  "missing_source": {
+    "Brand": 0,
+    "Price": 172,
+    "Body": 0,
+    "Mileage": 0,
+    "EngineV": 150,
+    "Engine Type": 0,
+    "Registration": 0,
+    "Year": 0,
+    "Model": 0
+  },
+  "exact_duplicate_rows_source": 73,
+  "missing_or_invalid_price_rows": 172,
+  "duplicate_labeled_rows_removed": 50,
+  "invalid_engine_values_set_missing": 20,
+  "analysis_rows": 4123,
+  "configuration_groups": 4005,
+  "repeated_configuration_groups": 82,
+  "brands": [
+    "Audi",
+    "BMW",
+    "Mercedes-Benz",
+    "Mitsubishi",
+    "Renault",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "vehicle_models": 308,
+  "model_year_range": [
+    1969,
+    2016
+  ],
+  "group_rule": "Exact agreement on all eight cleaned predictors; price excluded. Configuration proxy, not verified vehicle identity.",
+  "engine_rule": "Nonpositive or greater-than-10 engine values are treated as missing; remaining missing inputs are imputed within training folds.",
+  "outlier_rule": "Plausible high prices and high mileage remain in training and test evaluation.",
+  "sha256": "4be0c406c4dd157f03f490f6fb2685deec890fc104f4eb55b6e7fa225b16b4bf"
+}

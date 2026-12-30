@@ -72,7 +72,7 @@ Rank by absolute year difference divided by four plus relative mileage differenc
 
 ## Verification
 
-The executed notebook has 12 code cells. Ten Python tests cover data accounting, configuration isolation, feature leakage, baselines, matching, metrics, and invalid inputs. Browser checks cover 96 predictions across 12 model configurations, 43 selected-model cases, and 12 independent comparable cases. The shipped scripts also pass a DOM interaction harness. See `BUILD_STATUS.md` and `artifacts/release_verification.json`.
+The executed notebook has 12 code cells. Ten Python tests cover data accounting, configuration isolation, feature leakage, baselines, matching, metrics, and invalid inputs. Browser checks cover 96 predictions across 12 model configurations, 43 selected-model cases, and 12 independent comparable cases. The shipped scripts also pass a DOM interaction harness. See `artifacts/release_verification.json` for automated verification results.
 
 ## Limitations
 

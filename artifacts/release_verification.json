@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "source_rows": 4345,
+  "analysis_rows": 4123,
+  "group_overlap": 0,
+  "notebook_code_cells": 12,
+  "python_browser_parity": {
+    "status": "passed",
+    "selected_model": {
+      "cases": 43,
+      "max_absolute_error": 4.3655745685100555e-10
+    },
+    "all_families": {
+      "configurations": 12,
+      "predictions": 96,
+      "max_absolute_error": 1.8917489796876907e-10
+    },
+    "comparable_cases": 12,
+    "embedded_assets": "matched",
+    "source_sha256": "4be0c406c4dd157f03f490f6fb2685deec890fc104f4eb55b6e7fa225b16b4bf",
+    "dashboard_sha256": "d0e293c90a8b352d0e295bac9c8acc775bbb71e20ada951e2278f02f70c2eed9"
+  },
+  "demo_interaction_smoke": {
+    "status": "passed",
+    "checks": [
+      "initial estimate",
+      "recorded metrics",
+      "comparable listings",
+      "asking-price comparison",
+      "stale-result clearing",
+      "dependent brand/model selectors",
+      "invalid input",
+      "missing numeric input",
+      "reset",
+      "sparse-model warning",
+      "source example exclusion"
+    ],
+    "method": "shipped scripts in DOM harness"
+  }
+}

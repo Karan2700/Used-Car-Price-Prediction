@@ -1,0 +1,7 @@
+{
+  "winner": "SVR \u00b7 log price \u00b7 C=3",
+  "metric": "lowest mean five-fold grouped validation MAE",
+  "seed": 27,
+  "candidate_count": 18,
+  "test_used_for_selection": false
+}

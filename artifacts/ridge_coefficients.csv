@@ -1,0 +1,310 @@
+feature,coefficient
+numeric__mileage,-5804.528415645794
+numeric__engine_volume,6824.185421138679
+numeric__year,7212.184696179185
+category__brand_Audi,2481.5396434287336
+category__brand_BMW,4384.721009611502
+category__brand_Mercedes-Benz,10987.218958640582
+category__brand_Mitsubishi,-6319.448079550275
+category__brand_Renault,-6914.365057749805
+category__brand_Toyota,-3293.805349351716
+category__brand_Volkswagen,-1325.8611250292697
+category__model_key_Audi / 100,2824.048511854608
+category__model_key_Audi / 80,2604.475235976132
+category__model_key_Audi / 90,-38.17004947697508
+category__model_key_Audi / A1,-676.1065743362597
+category__model_key_Audi / A3,-521.5046120740693
+category__model_key_Audi / A4,-36.39597104465366
+category__model_key_Audi / A4 Allroad,262.02704847970773
+category__model_key_Audi / A5,-591.9114399792757
+category__model_key_Audi / A6,-1292.6448453415287
+category__model_key_Audi / A6 Allroad,-394.67617739843195
+category__model_key_Audi / A7,543.1221960014841
+category__model_key_Audi / A8,-857.0512253564071
+category__model_key_Audi / Q3,122.17392411343076
+category__model_key_Audi / Q5,404.79457463030064
+category__model_key_Audi / Q7,-846.0948368749844
+category__model_key_Audi / R8,2732.3967583068957
+category__model_key_Audi / S5,-74.88656283490111
+category__model_key_Audi / S8,-1210.4395989891202
+category__model_key_Audi / TT,-471.61671222688307
+category__model_key_BMW / 1 Series,-318.8424200855377
+category__model_key_BMW / 116,-578.6835424713535
+category__model_key_BMW / 118,-904.8428815636071
+category__model_key_BMW / 316,1270.3799745194246
+category__model_key_BMW / 318,834.2614553235479
+category__model_key_BMW / 320,17.80092996887856
+category__model_key_BMW / 323,-62.04492121765797
+category__model_key_BMW / 324,474.8060838512377
+category__model_key_BMW / 325,-874.1238764060853
+category__model_key_BMW / 328,-55.454533483168
+category__model_key_BMW / 330,-1568.2518281007713
+category__model_key_BMW / 335,-582.2298904496344
+category__model_key_BMW / 4 Series Gran Coupe,346.9131685625571
+category__model_key_BMW / 428,57.00995262038257
+category__model_key_BMW / 5 Series,22.55251117148219
+category__model_key_BMW / 5 Series GT,198.69309106636044
+category__model_key_BMW / 520,2293.1306282771843
+category__model_key_BMW / 523,1808.8334985333968
+category__model_key_BMW / 525,355.8483117708972
+category__model_key_BMW / 528,-278.5856924130741
+category__model_key_BMW / 530,-3630.1187256118496
+category__model_key_BMW / 535,640.8862455942632
+category__model_key_BMW / 540,-1477.427485392036
+category__model_key_BMW / 545,-547.6662189748092
+category__model_key_BMW / 550,781.8569031586483
+category__model_key_BMW / 6 Series Gran Coupe,1391.206002700507
+category__model_key_BMW / 630,-352.3499056024479
+category__model_key_BMW / 640,3730.3978299742357
+category__model_key_BMW / 645,-623.1953912943314
+category__model_key_BMW / 650,-699.5205520175288
+category__model_key_BMW / 730,735.0502727397536
+category__model_key_BMW / 735,-1212.1051201279163
+category__model_key_BMW / 740,-1464.9231845291617
+category__model_key_BMW / 745,-1991.6969131747044
+category__model_key_BMW / 750,1752.5239396205309
+category__model_key_BMW / 760,-1521.16862148674
+category__model_key_BMW / I3,236.14952627964345
+category__model_key_BMW / M5,-2.0649668142484874
+category__model_key_BMW / M6,859.315229179839
+category__model_key_BMW / X1,-2130.894549003887
+category__model_key_BMW / X3,-317.0452602067843
+category__model_key_BMW / X5,-1263.3209731988015
+category__model_key_BMW / X5 M,4701.868906258771
+category__model_key_BMW / X6,1940.012109838322
+category__model_key_BMW / X6 M,3138.9409048612524
+category__model_key_BMW / Z3,-155.15120962522366
+category__model_key_BMW / Z4,-592.0078030079711
+category__model_key_Mercedes-Benz / 190,1662.8860773232436
+category__model_key_Mercedes-Benz / 200,197.82306355097677
+category__model_key_Mercedes-Benz / 210,-445.35052424447986
+category__model_key_Mercedes-Benz / 220,-348.38351421513295
+category__model_key_Mercedes-Benz / 230,-159.23800664107978
+category__model_key_Mercedes-Benz / 250,-123.56480518824172
+category__model_key_Mercedes-Benz / 300,-61.06911785740224
+category__model_key_Mercedes-Benz / 320,-1085.2208258012263
+category__model_key_Mercedes-Benz / A 140,-694.4828369709993
+category__model_key_Mercedes-Benz / A 150,-841.7573387244643
+category__model_key_Mercedes-Benz / A 160,-356.7545272823749
+category__model_key_Mercedes-Benz / A 170,-883.7804162268129
+category__model_key_Mercedes-Benz / A 180,-493.4051857011402
+category__model_key_Mercedes-Benz / B 170,-347.3733470723688
+category__model_key_Mercedes-Benz / B 180,-1924.3847749708198
+category__model_key_Mercedes-Benz / B 200,-1505.2322906424158
+category__model_key_Mercedes-Benz / B-Class Electric Drive,-684.2242611653152
+category__model_key_Mercedes-Benz / C-Class,-4978.735312384825
+category__model_key_Mercedes-Benz / CL 180,153.1540296680277
+category__model_key_Mercedes-Benz / CL 500,-3837.6652939850514
+category__model_key_Mercedes-Benz / CL 55 AMG,-1416.4124486506212
+category__model_key_Mercedes-Benz / CL 550,-696.1150478594336
+category__model_key_Mercedes-Benz / CL 63 AMG,252.9898930672707
+category__model_key_Mercedes-Benz / CLA 200,-427.6389038209649
+category__model_key_Mercedes-Benz / CLA-Class,-158.8844816786286
+category__model_key_Mercedes-Benz / CLK 200,-546.6886838602225
+category__model_key_Mercedes-Benz / CLK 230,-862.812943644687
+category__model_key_Mercedes-Benz / CLK 240,-545.4754946841458
+category__model_key_Mercedes-Benz / CLK 280,-648.3211143363739
+category__model_key_Mercedes-Benz / CLK 320,-1399.155603654786
+category__model_key_Mercedes-Benz / CLK 430,-705.0146506632227
+category__model_key_Mercedes-Benz / CLS 350,-499.8616946062644
+category__model_key_Mercedes-Benz / CLS 400,1526.5169276224096
+category__model_key_Mercedes-Benz / CLS 500,25.489392697717044
+category__model_key_Mercedes-Benz / CLS 63 AMG,-1010.2077610107216
+category__model_key_Mercedes-Benz / E-Class,-6622.717928233303
+category__model_key_Mercedes-Benz / G 320,-34.13991707306609
+category__model_key_Mercedes-Benz / G 350,2497.8130229166873
+category__model_key_Mercedes-Benz / G 500,3831.663437036698
+category__model_key_Mercedes-Benz / G 55 AMG,-84.87139403833822
+category__model_key_Mercedes-Benz / G 63 AMG,11892.44580682209
+category__model_key_Mercedes-Benz / GL 320,-2289.621424831132
+category__model_key_Mercedes-Benz / GL 350,4848.247784966072
+category__model_key_Mercedes-Benz / GL 420,-687.4715515535574
+category__model_key_Mercedes-Benz / GL 450,-3071.6415290054097
+category__model_key_Mercedes-Benz / GL 500,-1535.247575178174
+category__model_key_Mercedes-Benz / GL 550,-717.5307416838867
+category__model_key_Mercedes-Benz / GLE-Class,7267.209925388595
+category__model_key_Mercedes-Benz / GLK 220,-763.1896892857468
+category__model_key_Mercedes-Benz / GLS 350,6961.130405398096
+category__model_key_Mercedes-Benz / GLS 400,3915.584481884212
+category__model_key_Mercedes-Benz / GLS 500,1942.5112917726954
+category__model_key_Mercedes-Benz / GLS 63,7046.108609534424
+category__model_key_Mercedes-Benz / MB,-41.43154045388662
+category__model_key_Mercedes-Benz / ML 250,-802.5923465019633
+category__model_key_Mercedes-Benz / ML 270,-1698.6029693559792
+category__model_key_Mercedes-Benz / ML 280,-571.4333335248422
+category__model_key_Mercedes-Benz / ML 320,-3187.40110880005
+category__model_key_Mercedes-Benz / ML 350,-5676.89032893068
+category__model_key_Mercedes-Benz / ML 400,-2487.3669910662593
+category__model_key_Mercedes-Benz / ML 430,-786.4201017504173
+category__model_key_Mercedes-Benz / ML 500,-283.52338021149905
+category__model_key_Mercedes-Benz / ML 550,-1039.9563419819783
+category__model_key_Mercedes-Benz / ML 63 AMG,-3573.8935056926002
+category__model_key_Mercedes-Benz / R 320,-642.8673752580785
+category__model_key_Mercedes-Benz / S 140,-849.4667898332842
+category__model_key_Mercedes-Benz / S 250,437.91271320824364
+category__model_key_Mercedes-Benz / S 280,1416.9754881544943
+category__model_key_Mercedes-Benz / S 300,-360.2767324883925
+category__model_key_Mercedes-Benz / S 320,-2331.579895766813
+category__model_key_Mercedes-Benz / S 350,7270.331199765931
+category__model_key_Mercedes-Benz / S 400,3655.199447360117
+category__model_key_Mercedes-Benz / S 420,-197.04985202882915
+category__model_key_Mercedes-Benz / S 430,-886.6789717978817
+category__model_key_Mercedes-Benz / S 500,4339.822005344456
+category__model_key_Mercedes-Benz / S 55,-139.47691984141167
+category__model_key_Mercedes-Benz / S 550,-5489.621005153061
+category__model_key_Mercedes-Benz / S 600,14183.804276987044
+category__model_key_Mercedes-Benz / S 63 AMG,7969.892630989664
+category__model_key_Mercedes-Benz / S 65 AMG,-512.784601699023
+category__model_key_Mercedes-Benz / S-Guard,7378.480924669624
+category__model_key_Mercedes-Benz / SL 500 (550),-883.9463403608959
+category__model_key_Mercedes-Benz / SL 55 AMG,-614.7691202669397
+category__model_key_Mercedes-Benz / SLK 200,-849.684536072194
+category__model_key_Mercedes-Benz / SLK 350,-800.348442126219
+category__model_key_Mercedes-Benz / Smart,-335.885074255984
+category__model_key_Mercedes-Benz / Sprinter,119.12576513310894
+category__model_key_Mercedes-Benz / Sprinter 208,-106.11918640640651
+category__model_key_Mercedes-Benz / Sprinter 210,-260.8917332417639
+category__model_key_Mercedes-Benz / Sprinter 211,-256.5267558273389
+category__model_key_Mercedes-Benz / Sprinter 212,-918.8406893626751
+category__model_key_Mercedes-Benz / Sprinter 213,-407.45625944622964
+category__model_key_Mercedes-Benz / Sprinter 312,-654.9650102375767
+category__model_key_Mercedes-Benz / Sprinter 313,-2356.293641277124
+category__model_key_Mercedes-Benz / Sprinter 315,-475.91889476592877
+category__model_key_Mercedes-Benz / Sprinter 316,-866.7919091698637
+category__model_key_Mercedes-Benz / Sprinter 318,-279.03835123065176
+category__model_key_Mercedes-Benz / Sprinter 319,3753.63039286734
+category__model_key_Mercedes-Benz / V 250,4082.2885903241463
+category__model_key_Mercedes-Benz / Viano,-96.37419446875049
+category__model_key_Mercedes-Benz / Vito,-12425.011436731907
+category__model_key_Mitsubishi / ASX,-728.2990445316908
+category__model_key_Mitsubishi / Carisma,1427.5662695922147
+category__model_key_Mitsubishi / Colt,566.5237466577153
+category__model_key_Mitsubishi / Eclipse,37.45691829027302
+category__model_key_Mitsubishi / Galant,4439.67828834588
+category__model_key_Mitsubishi / Grandis,19.71567996270643
+category__model_key_Mitsubishi / L 200,-2283.459791314834
+category__model_key_Mitsubishi / L 400,228.25688464759534
+category__model_key_Mitsubishi / Lancer,947.0965012519189
+category__model_key_Mitsubishi / Lancer Evolution,-390.11663171748415
+category__model_key_Mitsubishi / Lancer X,-1287.075859304181
+category__model_key_Mitsubishi / Lancer X Sportback,-102.77569907677808
+category__model_key_Mitsubishi / Outlander,-1842.6235560998518
+category__model_key_Mitsubishi / Outlander XL,-3165.3147498209796
+category__model_key_Mitsubishi / Pajero,861.9190360100893
+category__model_key_Mitsubishi / Pajero Pinin,45.65777080323247
+category__model_key_Mitsubishi / Pajero Sport,-3226.5457001861037
+category__model_key_Mitsubishi / Pajero Wagon,-3803.714732582868
+category__model_key_Mitsubishi / Space Star,976.1488065202753
+category__model_key_Mitsubishi / Space Wagon,835.797670329322
+category__model_key_Mitsubishi / Virage,124.66011267320447
+category__model_key_Renault / 19,458.71081084448195
+category__model_key_Renault / 21,482.07967036277154
+category__model_key_Renault / 25,1061.2141052793227
+category__model_key_Renault / 5,752.1326709751634
+category__model_key_Renault / 9,732.6013625946608
+category__model_key_Renault / Captur,-628.0765633506866
+category__model_key_Renault / Clio,468.52910931877824
+category__model_key_Renault / Dokker,-647.1845046577823
+category__model_key_Renault / Duster,-2454.5050697999195
+category__model_key_Renault / Espace,1064.8481495551118
+category__model_key_Renault / Fluence,-1309.0983953314194
+category__model_key_Renault / Grand Scenic,197.72510708782514
+category__model_key_Renault / Kangoo,-2670.707471769482
+category__model_key_Renault / Koleos,-1372.332231377053
+category__model_key_Renault / Laguna,1741.723304594397
+category__model_key_Renault / Logan,-2454.394317986095
+category__model_key_Renault / Master,-405.63172734880095
+category__model_key_Renault / Megane,246.75225406016548
+category__model_key_Renault / Sandero,-1184.4644491501028
+category__model_key_Renault / Sandero StepWay,-597.9531227417868
+category__model_key_Renault / Scenic,1186.0422594155912
+category__model_key_Renault / Symbol,-299.1145785813051
+category__model_key_Renault / Trafic,-1283.2614297439313
+category__model_key_Toyota / Auris,-2376.1024142080214
+category__model_key_Toyota / Avalon,-381.97902930242594
+category__model_key_Toyota / Avensis,-178.3323112633701
+category__model_key_Toyota / Aygo,-382.114621175212
+category__model_key_Toyota / Camry,-2497.22423153441
+category__model_key_Toyota / Carina,1819.1823867415053
+category__model_key_Toyota / Celica,405.05369348990564
+category__model_key_Toyota / Corolla,-35.88678015352285
+category__model_key_Toyota / Corolla Verso,168.71659649514908
+category__model_key_Toyota / FJ Cruiser,-624.0604854875186
+category__model_key_Toyota / Fortuner,-580.8230100499012
+category__model_key_Toyota / Hiace,398.65417827392747
+category__model_key_Toyota / Highlander,-1578.9244534752088
+category__model_key_Toyota / Hilux,-468.9005052110669
+category__model_key_Toyota / IQ,-5.946095739736118
+category__model_key_Toyota / Land Cruiser 100,-1813.2653624285117
+category__model_key_Toyota / Land Cruiser 105,-552.133548355898
+category__model_key_Toyota / Land Cruiser 200,13647.03718054038
+category__model_key_Toyota / Land Cruiser 80,-233.5638318264494
+category__model_key_Toyota / Land Cruiser Prado,-2120.2242692665664
+category__model_key_Toyota / Lite Ace,454.4527828272011
+category__model_key_Toyota / Mark II,676.659902429298
+category__model_key_Toyota / Previa,230.92929057918818
+category__model_key_Toyota / Prius,-331.8437860575853
+category__model_key_Toyota / Rav 4,-2959.775931534036
+category__model_key_Toyota / Scion,15.34953389427516
+category__model_key_Toyota / Sequoia,-413.61267707335855
+category__model_key_Toyota / Sienna,561.2600974576618
+category__model_key_Toyota / Tacoma,-427.3899454349455
+category__model_key_Toyota / Tundra,-2745.3941012864884
+category__model_key_Toyota / Venza,-585.2756456179047
+category__model_key_Toyota / Vista,252.19966498894755
+category__model_key_Toyota / Yaris,-630.5276205868493
+category__model_key_Volkswagen / Amarok,-153.0297746507462
+category__model_key_Volkswagen / Beetle,219.53640758785423
+category__model_key_Volkswagen / Bora,500.4871067586543
+category__model_key_Volkswagen / Caddy,-5488.345808189577
+category__model_key_Volkswagen / Caravelle,214.8802989727708
+category__model_key_Volkswagen / Cross Touran,82.20570635806402
+category__model_key_Volkswagen / Eos,-150.77545502428768
+category__model_key_Volkswagen / Golf II,4568.505095043608
+category__model_key_Volkswagen / Golf III,2737.0374954029685
+category__model_key_Volkswagen / Golf IV,1936.9450105504557
+category__model_key_Volkswagen / Golf Plus,-338.86597946375184
+category__model_key_Volkswagen / Golf V,-337.64261872588906
+category__model_key_Volkswagen / Golf VI,-1781.7902580095301
+category__model_key_Volkswagen / Golf VII,107.87035237911827
+category__model_key_Volkswagen / Golf Variant,-941.0766515317646
+category__model_key_Volkswagen / Jetta,-190.2827935121021
+category__model_key_Volkswagen / LT,-875.5905767965677
+category__model_key_Volkswagen / Lupo,217.7554276105254
+category__model_key_Volkswagen / Multivan,4212.353378718648
+category__model_key_Volkswagen / New Beetle,-173.53140922139
+category__model_key_Volkswagen / Passat B2,1245.2065427789082
+category__model_key_Volkswagen / Passat B3,4467.808427654409
+category__model_key_Volkswagen / Passat B4,1951.1001117336677
+category__model_key_Volkswagen / Passat B5,2509.9181325926684
+category__model_key_Volkswagen / Passat B6,-3362.0138802571696
+category__model_key_Volkswagen / Passat B7,-1701.6693782362222
+category__model_key_Volkswagen / Passat B8,384.03389679082034
+category__model_key_Volkswagen / Passat CC,153.35278388093596
+category__model_key_Volkswagen / Phaeton,-46.80154217101212
+category__model_key_Volkswagen / Polo,-5512.990657640371
+category__model_key_Volkswagen / Scirocco,-381.41846557762165
+category__model_key_Volkswagen / Sharan,1025.8978051951422
+category__model_key_Volkswagen / Syncro,112.56577126186316
+category__model_key_Volkswagen / T2 (Transporter),38.35989957969601
+category__model_key_Volkswagen / T3 (Transporter),156.24202364579605
+category__model_key_Volkswagen / T4 (Transporter),2933.452551756885
+category__model_key_Volkswagen / T5 (Transporter),-3621.569917819883
+category__model_key_Volkswagen / T6 (Transporter),-1686.812688230175
+category__model_key_Volkswagen / Tiguan,-2633.8015811909713
+category__model_key_Volkswagen / Touareg,-1448.584923053238
+category__model_key_Volkswagen / Touran,-506.1529405613779
+category__model_key_Volkswagen / Up,-679.6971500597962
+category__model_key_Volkswagen / Vento,911.0690986408191
+category__body_crossover,4307.858604204519
+category__body_hatch,-815.473734354265
+category__body_other,1352.5333352263026
+category__body_sedan,-1762.0359525436143
+category__body_vagon,-1675.290047695119
+category__body_van,-1407.5922048374891
+category__engine_type_Diesel,2916.819290358769
+category__engine_type_Gas,-2104.4566314873955
+category__engine_type_Other,-909.2554601004134
+category__engine_type_Petrol,96.89280122939729
+category__registration_no,-3404.2390012657047
+category__registration_yes,3404.2390012656965
